@@ -1,0 +1,14 @@
+.r-row{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.col-1{
+    width: 500px;
+    background-color: aqua;
+}
+
+.col-2{
+    width: 500px;
+    background-color: beige;
+}
